@@ -1,0 +1,53 @@
+.section {
+  background-color: #24353f;
+  min-height: 100vh;
+}
+body {
+  font-family: "Titillium Web", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+form {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+  width: 65%;
+}
+.form-control {
+  background-color: #24353f;
+}
+.form-control:focus {
+  box-shadow: none;
+  background-color: #24353f;
+}
+.form-control::placeholder {
+  color: #b0bdc3;
+}
+form h1 {
+  color: #17a2b8;
+}
+.btn-primary {
+  border-color: #1993a7;
+  color: #1993a7;
+}
+.sign-btn {
+  transition: all 0.2s;
+}
+.sign-btn:hover {
+  background-color: #1993a7 !important;
+  border-color: none !important ;
+  color: white !important;
+}
+.signin-link::before {
+  content: "";
+  position: absolute;
+  width: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background-color: white;
+  transition: all 0.5s;
+}
+.signin-link:hover::before {
+  width: 100%;
+}

@@ -1,0 +1,33 @@
+body {
+  font-family: "Titillium Web", sans-serif;
+  background-color: #24353f;
+  min-height: 100vh;
+}
+a {
+  text-decoration: none;
+  /* color: inherit; */
+}
+section .container {
+  height: calc(100vh - 57.5px);
+}
+nav {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.my-btn {
+  color: rgba(255, 255, 255, 0.5);
+}
+.my-btn:hover {
+  color: white;
+}
+.content {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+  width: 65%;
+}
+.content h1 {
+  color: #17a2b8;
+}
+.navbar-toggler {
+  /* border-color: rgba(255, 255, 255, 0.1) !important; */
+  color: rgba(255, 255, 255, 0.5) !important;
+  /* color: none !important; */
+}

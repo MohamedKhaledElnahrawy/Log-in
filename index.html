@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <!-- Main Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="./b&f/all.min.css">
+    <!-- Bootstrab CSS -->
+    <link rel="stylesheet" href="./b&f/bootstrap.min.css">
+    <!-- Main File CSS -->
+    <link rel="stylesheet" href="./css/signup.css">
+
+</head>
+
+<body>
+    <section class="section  ">
+        <div class="container py-5">
+
+            <form action="" class=" mx-auto p-5">
+                <h1 class="text-center">Smart Login System</h1>
+
+                <input id="name-input" class="myInput form-control my-3 text-white" type="text"
+                    placeholder="Enter your name" aria-label="default input example">
+                <p id="nameMsg" class=" d-none my-0 text-danger">username must be 3-18 characters and contain only
+                    letters, numbers, underscores and start at least 3 chars</p>
+                <input id="mail" class="myInput form-control my-3 text-white" type="email"
+                    placeholder="Enter your email" aria-label="default input example">
+                <p id="emailMsg" class=" d-none my-0 text-danger">please enter a valid email address</p>
+
+                <input id="pass" class=" myInput form-control text-white my-3" type="text"
+                    placeholder="Enter your password" aria-label="default input example">
+                <p id="passMsg" class=" d-none pb-3 my-0 text-danger">please enter a passwords at least 6 chars or
+                    numbers</p>
+                <p id="required" class=" d-none text-center text-danger">All inputs is required</p>
+                <p id="done" class=" d-none text-center fs-5 text-success">Success</p>
+                <p id="emailExist" class=" d-none text-center text-danger">email is already exist</p>
+                <div class="d-grid gap-2">
+                    <button class="sign-btn btn btn-primary my-2 bg-transparent" type="button">
+                        <a href="">
+                            Sign Up</button>
+                    </a>
+                </div>
+
+                <p class="text-white text-center py-2">You have an account?
+                    <a id="signInLink" class="signin-link position-relative " href=" http://127.0.0.1:5500/login.html">Sign In</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <!-- bootstrap js -->
+    <script src="./b&f/bootstrap.bundle.min.js"></script>
+    <!-- main JS -->
+    <script src="./js/signup.js"></script>
+</body>
+
+</html>
